@@ -1,0 +1,109 @@
+body{
+margin: 0;
+font-family: Arial, sans-serif;
+
+}
+
+.container {
+    width: 100%;
+    max-width: 600px;
+    position: absolute;
+    top: 42%; 
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.logo{
+width: 300px;
+margin-bottom: 35px;
+
+}
+
+
+.search-container{
+    position: relative;
+    width: 100%;
+    max-width: 580px;
+    margin: 0 auto;
+}
+
+
+.search-box {
+    width: 100%;
+    height: 45px;
+    padding: 0 45px;
+    border-radius: 30px;
+    border: 1px solid #dfe1e5;
+    outline: none;
+
+    box-shadow: 0 1px 6px rgba(32,33,36,0.28);
+    font-size: 16px;
+}
+
+.search-box:hover{
+    box-shadow: 0 1px 6px rgba(32,33,36,0.4);
+
+}
+
+.search-box:focus{
+    box-shadow: 0 1px 6px rgba(32,33,36,0.4);
+    border-color: rgba(223,225,229,0);
+}
+
+
+.buttons {
+    margin-top: 25px;
+}
+
+.buttons button {
+    padding: 10px 16px;
+    margin: 5px;
+    border: 1px solid #f2f2f2;
+    background-color: #f8f9fa;
+    cursor: pointer;
+}
+
+.buttons button:hover {
+    border: 1px solid #ccc;
+}
+
+.topo{
+position: fixed;
+top: 15px;
+right: 20px;
+text-align: right; 
+
+}
+
+.topo a,
+.apps,
+.perfil {
+
+display: inline-block;
+vertical-align: middle;
+}
+
+.apps{
+display: inline-block;
+margin: 0 10px;
+cursor: pointer;
+
+}
+
+.perfil{
+width: 30px;
+border-radius: 50%;
+vertical-align: middle;
+
+}
+
+.lupa{
+    position: absolute;
+    left: 15px; 
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 16px;
+    color: #9aa0a6;
+    pointer-events: none; 
+}
